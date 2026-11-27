@@ -11,6 +11,8 @@ An intelligent research assistant built with Python, FastAPI, LLMs, retrieval-au
 Activate your virtual environment, then install the project and development dependencies:
 
 ```bash
+python3.11 -m venv .venv311
+source .venv311/bin/activate
 python -m pip install -e '.[dev]'
 ```
 
@@ -25,7 +27,7 @@ Check `http://127.0.0.1:8000/health` for the health response. Interactive API do
 ## Tests
 
 ```bash
-pytest
+python -m pytest
 ```
 
 ## Configuration
