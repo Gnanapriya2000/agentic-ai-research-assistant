@@ -24,6 +24,16 @@ uvicorn agentic_ai_research_assistant.main:app --reload --app-dir src
 
 Check `http://127.0.0.1:8000/health` for the health response. Interactive API documentation is available at `http://127.0.0.1:8000/docs`.
 
+The chat endpoint defaults to deterministic mock mode:
+
+```bash
+curl -X POST http://127.0.0.1:8000/chat \
+  -H 'Content-Type: application/json' \
+  -d '{"message":"Explain embeddings","temperature":0.2,"max_tokens":512}'
+```
+
+Set `LLM_PROVIDER=openai` and provide `OPENAI_API_KEY` to use an OpenAI-compatible chat completions endpoint. Model and base URL are configurable with `OPENAI_MODEL` and `OPENAI_BASE_URL`.
+
 ## Tests
 
 ```bash

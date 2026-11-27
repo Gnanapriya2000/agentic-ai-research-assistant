@@ -12,6 +12,9 @@ Phase 0 — Engineering foundation.
 - `/health` endpoint implemented
 - Initial pytest test implemented
 - Python 3.11 virtual environment instructions documented
+- Provider-independent mock and OpenAI-compatible chat foundation
+- Typed `/chat` API, prompt templates and normalized usage metadata
+- Phase 1 unit and endpoint tests
 
 ## Phase Sequence
 

@@ -4,8 +4,8 @@
 
 - Date: 2026-11-27
 - Branch: `main`
-- Commit: `6606a87`
-- Working tree: updating status after the foundation commit
+- Commit: after Phase 1 implementation
+- Working tree: Phase 1 implementation pending commit
 
 ## Completed Milestones
 
@@ -15,6 +15,8 @@
 - Baseline test passed under Python 3.11
 - Project kickoff architecture and roadmap documented
 - Development and contribution guidance expanded
+- Mock and OpenAI-compatible provider abstraction implemented
+- Typed `/chat` endpoint and prompt templates implemented
 
 ## Current Implementation
 
@@ -23,6 +25,8 @@
 - Editable Python package configuration
 - pytest test configuration
 - Placeholder environment configuration
+- Provider-independent chat service
+- Mock and OpenAI-compatible LLM providers
 
 ## Files Changed
 
@@ -40,7 +44,7 @@
 
 ```text
 .venv311/bin/python -m pytest
-1 passed, 1 warning
+6 passed, 1 warning
 ```
 
 The warning is a FastAPI/TestClient Starlette deprecation notice. It is not a test failure.
@@ -58,7 +62,8 @@ The warning is a FastAPI/TestClient Starlette deprecation notice. It is not a te
 - LangGraph is deferred until a working bounded single-agent workflow exists.
 - MCP and A2A are deferred until their prerequisites are implemented.
 - Mock-provider development will be used before paid API calls.
+- OpenAI-compatible chat support is implemented but was not called with real credentials.
 
 ## Next Exact Task
 
-Approve the Phase 1 milestone: provider-independent LLM abstraction, a chat API, prompt templates, structured responses, mock mode and unit tests.
+Approve the next Phase 2 milestone: document loading, text cleaning, metadata extraction and chunking.
